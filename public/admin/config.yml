@@ -1,0 +1,105 @@
+# Local content editing works with `npm run cms:proxy`.
+# For production editing on GitHub + Vercel, replace the backend block below
+# with a repository-specific GitHub OAuth or Git provider configuration.
+backend:
+  name: git-gateway
+  branch: main
+
+local_backend: true
+
+media_folder: "public/uploads"
+public_folder: "/uploads"
+
+collections:
+  - label: "News"
+    name: "news"
+    folder: "content/news"
+    create: true
+    delete: true
+    extension: "mdx"
+    format: "frontmatter"
+    slug: "{{slug}}"
+    summary: "{{title}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - label: "Date"
+        name: "date"
+        widget: "datetime"
+        format: "YYYY-MM-DD"
+        time_format: false
+        date_format: "YYYY-MM-DD"
+      - { label: "Category", name: "category", widget: "string" }
+      - { label: "Summary", name: "summary", widget: "text" }
+      - { label: "Image", name: "image", widget: "image", required: false }
+      - { label: "Body", name: "body", widget: "markdown" }
+
+  - label: "People"
+    label_singular: "Member"
+    name: "people"
+    folder: "content/people"
+    create: true
+    delete: true
+    extension: "json"
+    format: "json"
+    identifier_field: "name"
+    path: "{{group}}/{{slug}}"
+    summary: "{{name}} - {{group}}"
+    fields:
+      - label: "Group"
+        name: "group"
+        widget: "select"
+        hint: "Choose the people group before saving. The site uses this field as the source of truth."
+        options:
+          - { label: "Staff members", value: "staff" }
+          - { label: "PhD students", value: "phd" }
+          - { label: "Research assistants / master students", value: "assistants" }
+          - { label: "Bachelor students", value: "bachelor" }
+          - { label: "Former members", value: "former-members" }
+      - { label: "Name", name: "name", widget: "string" }
+      - { label: "Role", name: "role", widget: "string" }
+      - { label: "Bio", name: "bio", widget: "text" }
+      - { label: "Focus", name: "focus", widget: "string" }
+      - { label: "Sort order", name: "sortOrder", widget: "number", value_type: "int", default: 100 }
+      - { label: "Image", name: "image", widget: "image", required: false, hint: "Optional. Recommended path: /uploads/people/..." }
+      - { label: "Email", name: "email", widget: "string", required: false, hint: "Optional public contact only." }
+
+  - label: "Student Projects"
+    name: "student_projects"
+    folder: "content/student-projects"
+    create: true
+    delete: true
+    extension: "mdx"
+    format: "frontmatter"
+    slug: "{{slug}}"
+    summary: "{{title}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Summary", name: "summary", widget: "text" }
+      - { label: "Skill level", name: "skillLevel", widget: "string" }
+      - { label: "Status", name: "status", widget: "string" }
+      - { label: "Duration", name: "duration", widget: "string" }
+      - { label: "Sort order", name: "sortOrder", widget: "number", value_type: "int", default: 100 }
+      - { label: "Image", name: "image", widget: "image", required: false }
+      - { label: "Body", name: "body", widget: "markdown" }
+
+  - label: "Vacancies"
+    name: "vacancies"
+    folder: "content/vacancies"
+    create: true
+    delete: true
+    extension: "mdx"
+    format: "frontmatter"
+    slug: "{{slug}}"
+    summary: "{{title}}"
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Status", name: "status", widget: "string" }
+      - { label: "Summary", name: "summary", widget: "text" }
+      - label: "Profile"
+        name: "profile"
+        widget: "list"
+        field: { label: "Requirement", name: "requirement", widget: "string" }
+      - { label: "How to apply", name: "apply", widget: "text" }
+      - { label: "Sort order", name: "sortOrder", widget: "number", value_type: "int", default: 100 }
+      - { label: "Image", name: "image", widget: "image", required: false }
+      - { label: "Body", name: "body", widget: "markdown" }

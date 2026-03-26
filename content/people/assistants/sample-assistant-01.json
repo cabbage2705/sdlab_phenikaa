@@ -1,0 +1,9 @@
+{
+    "group":  "assistants",
+    "name":  "Sample Assistant 01",
+    "role":  "Research assistant",
+    "bio":  "Sample profile text for a team member supporting setup, notes, and shared tasks.",
+    "focus":  "Workflow support",
+    "sortOrder":  1,
+    "image":  "/uploads/people/sample-person-support.svg"
+}

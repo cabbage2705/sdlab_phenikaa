@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#eef2f6"/>
+  <rect x="90" y="90" width="1020" height="620" rx="20" fill="#ffffff" stroke="#d5dde4" stroke-width="6"/>
+  <path d="M170 250h860M170 400h860M170 550h860" stroke="#d5dde4" stroke-width="8"/>
+  <path d="M270 160v480M470 160v480M670 160v480M870 160v480" stroke="#d5dde4" stroke-width="8"/>
+  <path d="M200 220c180 110 320 110 500 0s320-110 500 0" fill="none" stroke="#d6e4ef" stroke-width="24" stroke-linecap="round"/>
+  <path d="M200 470c180-110 320-110 500 0s320 110 500 0" fill="none" stroke="#d6e4ef" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="620" cy="390" r="54" fill="#1d4d78"/>
+  <circle cx="620" cy="390" r="22" fill="#eef2f6"/>
+  <rect x="500" y="510" width="240" height="80" rx="16" fill="#edf2f6" stroke="#d5dde4" stroke-width="5"/>
+  <text x="545" y="560" font-size="34" font-family="Arial, sans-serif" fill="#1d4d78">Lab location</text>
+</svg>

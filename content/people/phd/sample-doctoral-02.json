@@ -1,0 +1,9 @@
+{
+    "group":  "phd",
+    "name":  "Sample Doctoral 02",
+    "role":  "Doctoral researcher",
+    "bio":  "Sample profile text for a second doctoral researcher focused on structured project work.",
+    "focus":  "Systems review and model refinement",
+    "sortOrder":  2,
+    "image":  "/uploads/people/sample-person-support.svg"
+}

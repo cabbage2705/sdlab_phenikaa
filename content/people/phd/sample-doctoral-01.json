@@ -1,0 +1,9 @@
+{
+    "group":  "phd",
+    "name":  "Sample Doctoral 01",
+    "role":  "Doctoral researcher",
+    "bio":  "Sample profile text for a doctoral researcher working on a long-form study theme.",
+    "focus":  "Methods and case-study development",
+    "sortOrder":  1,
+    "image":  "/uploads/people/sample-person-lead.svg"
+}

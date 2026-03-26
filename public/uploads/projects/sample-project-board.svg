@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#eef2f6"/>
+  <rect x="100" y="120" width="1000" height="560" rx="24" fill="#ffffff" stroke="#d5dde4" stroke-width="6"/>
+  <rect x="180" y="200" width="220" height="300" rx="18" fill="#d6e4ef"/>
+  <rect x="450" y="200" width="220" height="300" rx="18" fill="#1d4d78"/>
+  <rect x="720" y="200" width="220" height="300" rx="18" fill="#d6e4ef"/>
+  <text x="170" y="170" font-size="34" font-family="Arial, sans-serif" fill="#1d4d78">Sample project image</text>
+</svg>

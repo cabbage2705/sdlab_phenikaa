@@ -1,0 +1,9 @@
+{
+    "group":  "assistants",
+    "name":  "Sample Master 02",
+    "role":  "Master student",
+    "bio":  "Sample profile text for a project-based student role within the lab structure.",
+    "focus":  "Project delivery",
+    "sortOrder":  2,
+    "image":  "/uploads/people/sample-person-lead.svg"
+}

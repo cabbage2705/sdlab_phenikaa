@@ -1,0 +1,9 @@
+{
+    "group":  "bachelor",
+    "name":  "Sample Student 02",
+    "role":  "Undergraduate researcher",
+    "bio":  "Sample profile text for a student assisting with review, visuals, and summaries.",
+    "focus":  "Visual documentation",
+    "sortOrder":  2,
+    "image":  "/uploads/people/sample-person-lead.svg"
+}

@@ -1,0 +1,9 @@
+{
+    "group":  "former-members",
+    "name":  "Sample Former 01",
+    "role":  "Former researcher",
+    "bio":  "Sample archive profile used to show how former-member pages can be structured.",
+    "focus":  "Alumni pathway",
+    "sortOrder":  1,
+    "image":  "/uploads/people/sample-person-lead.svg"
+}

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#eef2f6"/>
+  <rect x="100" y="120" width="1000" height="560" rx="24" fill="#ffffff" stroke="#d5dde4" stroke-width="6"/>
+  <rect x="170" y="210" width="860" height="120" rx="18" fill="#1d4d78"/>
+  <rect x="170" y="380" width="400" height="170" rx="18" fill="#d6e4ef"/>
+  <rect x="630" y="380" width="400" height="170" rx="18" fill="#edf2f6" stroke="#d5dde4" stroke-width="5"/>
+  <text x="170" y="180" font-size="34" font-family="Arial, sans-serif" fill="#1d4d78">Sample vacancy image</text>
+</svg>

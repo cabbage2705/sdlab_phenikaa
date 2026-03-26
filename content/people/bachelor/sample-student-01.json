@@ -1,0 +1,9 @@
+{
+    "group":  "bachelor",
+    "name":  "Sample Student 01",
+    "role":  "Undergraduate researcher",
+    "bio":  "Sample profile text for an undergraduate contributor working on a short project theme.",
+    "focus":  "Student exercises",
+    "sortOrder":  1,
+    "image":  "/uploads/people/sample-person-support.svg"
+}

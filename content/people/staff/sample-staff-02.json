@@ -1,0 +1,9 @@
+{
+    "group":  "staff",
+    "name":  "Sample Staff 02",
+    "role":  "Research coordinator",
+    "bio":  "Sample profile text for a staff member supporting schedules, communication, and project reviews.",
+    "focus":  "Project flow and documentation",
+    "sortOrder":  2,
+    "image":  "/uploads/people/sample-person-support.svg"
+}

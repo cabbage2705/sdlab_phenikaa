@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#eef2f6"/>
+  <rect x="100" y="120" width="1000" height="560" rx="24" fill="#ffffff" stroke="#d5dde4" stroke-width="6"/>
+  <rect x="180" y="200" width="540" height="250" rx="18" fill="#1d4d78"/>
+  <rect x="780" y="200" width="220" height="250" rx="18" fill="#d6e4ef"/>
+  <circle cx="250" cy="550" r="42" fill="#1d4d78"/>
+  <circle cx="390" cy="550" r="42" fill="#1d4d78"/>
+  <circle cx="530" cy="550" r="42" fill="#3f5f7a"/>
+  <circle cx="670" cy="550" r="42" fill="#3f5f7a"/>
+  <text x="170" y="170" font-size="34" font-family="Arial, sans-serif" fill="#1d4d78">Sample workshop image</text>
+</svg>

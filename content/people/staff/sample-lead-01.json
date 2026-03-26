@@ -1,0 +1,9 @@
+{
+    "group":  "staff",
+    "name":  "Sample Lead 01",
+    "role":  "Lab director",
+    "bio":  "Sample profile text for the lab lead. This record is managed from JSON for easy editing.",
+    "focus":  "Strategy, planning, and lab coordination",
+    "sortOrder":  1,
+    "image":  "/uploads/people/sample-person-lead.svg"
+}
